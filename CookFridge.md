@@ -20,8 +20,7 @@ We thought about fridge and the issues about wasting food. So we want to do App 
 ## Provisional schedule
 
 ## Version 1.0
-
-## Functionalities
+# Functionalities
 1) Connexion between launchpad & App
 2) Creation of Android/IOS App
 * The App will allow to add product to a list. A product will be characterized by 2 informations :  Name of the product / Expiration date
