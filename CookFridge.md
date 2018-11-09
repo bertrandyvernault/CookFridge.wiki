@@ -11,13 +11,15 @@ We thought about fridge and the issues about wasting food. So we want to do App 
 # Specifications
 
 ## Electronic specification
-* LaunchPad "TM4C123GH6PM" + Bluetooth modul or BLE (Bluetooth low energy)
+* LaunchPad "TM4C123GH6PM" + Bluetooth modul + 2 LED (ON/OFF, BLUETOOTH) + 2 Buttons (ON/OFF, BLUETOOTH) + Battery
 
 ## Computer specification
 * Programmation: C / C++
 * Application: iOS / Android
 
 ## Provisional schedule
+
+Version 1.0 --> 23/11/18
 
 ## Version 1.0
 # Functionalities
