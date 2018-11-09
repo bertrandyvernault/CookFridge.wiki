@@ -4,10 +4,6 @@
 
 We are two passionate about new technologies and we want do improve our skills and do something we like. We thought about a connected object because we think this the futur of tomorrow.
 
-## Objective of the project
-
-Created an functional working connected Object
-
 ## Project description
 
 We thought about fridge and the issues about wasting food. So we want to do App who will list what we have in the fridge with the expiration date and maybe with ideas of meal to coke with and other functionality.
