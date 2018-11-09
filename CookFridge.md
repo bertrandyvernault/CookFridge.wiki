@@ -2,9 +2,15 @@
 
 ## Context
 
+We are two passionates about new technologies and we want do improve our skills and do something we like. We thought about a connected object because we think this the futur of tomorrow.
+
 ## Objective of the project
 
+Created an functional working connected Object
+
 ## Project description
+
+We thought about fridge and the issues about wasting food. So we think about doing an App
 
 # Specifications
 
