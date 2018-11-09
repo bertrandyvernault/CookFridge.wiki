@@ -2,7 +2,7 @@
 
 ## Context
 
-We are two passionates about new technologies and we want do improve our skills and do something we like. We thought about a connected object because we think this the futur of tomorrow.
+We are two passionate about new technologies and we want do improve our skills and do something we like. We thought about a connected object because we think this the futur of tomorrow.
 
 ## Objective of the project
 
